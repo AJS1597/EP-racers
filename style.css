@@ -1,0 +1,79 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; height: 100%; overflow: hidden; background: #05070c; color: #eef2ff;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; -webkit-user-select: none; user-select: none; touch-action: none; }
+#c { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+
+.overlay { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+  background: radial-gradient(ellipse at 50% 40%, rgba(14, 22, 44, 0.82), rgba(3, 5, 10, 0.96));
+  z-index: 20; padding: 18px; overflow: auto; }
+.hidden { display: none !important; }
+
+.load-box, .menu-box { width: min(720px, 100%); text-align: center; }
+.menu-box.small { width: min(420px, 100%); }
+.menu-box { background: rgba(8, 11, 20, 0.72); border: 1px solid rgba(90, 160, 255, 0.25);
+  border-radius: 16px; padding: 28px 24px; box-shadow: 0 0 60px rgba(40, 110, 255, 0.18); }
+.logo { font-size: 58px; font-weight: 900; font-style: italic; letter-spacing: 2px; line-height: 1;
+  color: #fff; text-shadow: 0 0 18px rgba(80, 160, 255, 0.9), 0 0 46px rgba(255, 60, 180, 0.55); }
+.logo span { color: #ff3fa4; margin-left: 6px; }
+.logo.small { font-size: 30px; margin-bottom: 18px; }
+.tagline { margin-top: 8px; font-size: 13px; letter-spacing: 4px; color: #8fb6ff; }
+.blurb { margin: 16px auto 18px; max-width: 520px; font-size: 14px; line-height: 1.5; color: #b9c6e6; }
+
+.load-bar { margin: 26px auto 10px; width: 260px; height: 6px; border-radius: 6px; background: #16203a; overflow: hidden; }
+#load-fill { width: 0%; height: 100%; background: linear-gradient(90deg, #39a6ff, #ff3fa4); transition: width 0.2s; }
+#load-text { font-size: 12px; letter-spacing: 2px; color: #7f93bd; }
+
+.cars { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin: 10px 0 18px; }
+.car-card { width: 170px; padding: 12px; border-radius: 12px; cursor: pointer; text-align: left;
+  background: rgba(16, 22, 38, 0.85); border: 1px solid rgba(90, 140, 220, 0.25); transition: all 0.15s; }
+.car-card:hover { border-color: rgba(120, 190, 255, 0.7); }
+.car-card.sel { border-color: #ff3fa4; box-shadow: 0 0 22px rgba(255, 63, 164, 0.35); }
+.car-swatch { height: 8px; border-radius: 4px; margin-bottom: 8px; }
+.car-card b { display: block; font-size: 15px; font-style: italic; letter-spacing: 0.5px; }
+.car-card small { display: block; font-size: 11px; color: #8fa1c7; margin-top: 2px; }
+.car-stats { display: flex; gap: 6px; margin-top: 8px; }
+.car-stats span { flex: 1; height: 4px; border-radius: 2px; background: #1c2842; position: relative; overflow: hidden; }
+.car-stats i { position: absolute; left: 0; top: 0; bottom: 0; background: #4fb6ff; }
+
+.btn { display: inline-block; padding: 12px 26px; margin: 6px; border-radius: 10px; cursor: pointer;
+  border: 1px solid rgba(120, 170, 255, 0.45); background: rgba(20, 32, 58, 0.9); color: #e9f1ff;
+  font-size: 15px; font-weight: 700; font-style: italic; letter-spacing: 1.5px; }
+.btn:hover { background: rgba(36, 58, 100, 0.95); }
+.btn.primary { border-color: #ff3fa4; background: linear-gradient(135deg, rgba(255, 63, 164, 0.32), rgba(60, 150, 255, 0.32));
+  text-shadow: 0 0 10px rgba(255, 120, 200, 0.6); }
+.keys { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 6px 16px; justify-content: center;
+  font-size: 12px; color: #8b9dc4; }
+.keys b { color: #d8e6ff; }
+
+#hud { position: fixed; inset: 0; pointer-events: none; z-index: 10; }
+#banner { position: absolute; top: 16px; left: 50%; transform: translateX(-50%);
+  padding: 6px 20px; border-radius: 20px; background: rgba(6, 10, 20, 0.55);
+  border: 1px solid rgba(90, 150, 255, 0.25); font-size: 14px; font-style: italic; letter-spacing: 1.5px; color: #dce9ff; white-space: nowrap; }
+#minimap-wrap { position: absolute; top: 14px; right: 14px; width: 220px; height: 220px; border-radius: 50%;
+  overflow: hidden; border: 2px solid rgba(90, 160, 255, 0.5); box-shadow: 0 0 24px rgba(40, 100, 255, 0.35); background: rgba(4, 8, 16, 0.85); }
+#minimap { width: 100%; height: 100%; display: block; }
+#speedo { position: absolute; bottom: 18px; left: 18px; min-width: 230px; padding: 12px 18px; border-radius: 14px;
+  background: rgba(6, 10, 20, 0.55); border: 1px solid rgba(90, 150, 255, 0.25); }
+#speedo .row { display: flex; align-items: baseline; gap: 8px; }
+#speed { font-size: 54px; font-weight: 900; font-style: italic; line-height: 1; color: #fff;
+  text-shadow: 0 0 18px rgba(70, 170, 255, 0.8); min-width: 100px; text-align: right; font-variant-numeric: tabular-nums; }
+#speedo .unit { font-size: 12px; letter-spacing: 2px; color: #8fb6ff; }
+#gear { margin-left: auto; font-size: 26px; font-weight: 900; font-style: italic; color: #ff3fa4; width: 34px; text-align: center; }
+.bar { position: relative; height: 12px; margin-top: 10px; border-radius: 6px; background: #131d34; overflow: hidden; }
+.bar span { position: absolute; left: 8px; top: -1px; font-size: 9px; letter-spacing: 2px; color: #a9c3f0; line-height: 12px; }
+.bar.nitro i, #nitro-fill { position: absolute; left: 0; top: 0; bottom: 0; width: 50%;
+  background: linear-gradient(90deg, #2f8cff, #7fe0ff); }
+#drift { margin-top: 6px; height: 16px; font-size: 13px; font-style: italic; color: #ffd34d; text-align: right; }
+#topleft { position: absolute; bottom: 18px; right: 18px; text-align: right; font-size: 12px; letter-spacing: 1.5px; color: #9fb6e2; }
+#car-name { font-size: 15px; font-style: italic; color: #dfeaff; }
+#tod-name { margin-top: 2px; }
+
+#touch { display: none; position: absolute; inset: auto 0 0 0; padding: 0 14px 90px; justify-content: space-between; pointer-events: none; }
+#touch .pad { display: flex; gap: 12px; pointer-events: auto; }
+#touch button { width: 64px; height: 64px; border-radius: 50%; border: 1px solid rgba(120, 170, 255, 0.45);
+  background: rgba(16, 26, 46, 0.6); color: #dce9ff; font-size: 22px; touch-action: none; }
+#touch button:active { background: rgba(255, 63, 164, 0.45); }
+@media (pointer: coarse) { #touch { display: flex; } #speedo { left: 50%; transform: translateX(-50%); bottom: 14px; } }
+
+#err { z-index: 40; }
+#err-text { white-space: pre-wrap; text-align: left; font-size: 12px; color: #ffb4b4; }

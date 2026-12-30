@@ -1,0 +1,8 @@
+[
+  {"name": "32_millers_roast_beef_pawtucket", "lat": 41.8058, "lon": -71.3606, "heading": 0},
+  {"name": "33_millers_famous_warren", "lat": 41.8115, "lon": -71.3591, "heading": 280},
+  {"name": "34_town_pizza_plaza", "lat": 41.7601, "lon": -71.3452, "heading": 250},
+  {"name": "35_county_rd_at_trail", "lat": 41.7564, "lon": -71.3256, "heading": 300},
+  {"name": "36_county_rd_to_willett", "lat": 41.7590, "lon": -71.3420, "heading": 320},
+  {"name": "37_massasoit_county_barrington", "lat": 41.7493, "lon": -71.3186, "heading": 90}
+]

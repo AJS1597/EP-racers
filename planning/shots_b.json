@@ -1,0 +1,10 @@
+[
+  {"name": "24_wampanoag_start_south", "lat": 41.7979, "lon": -71.3632, "heading": 160},
+  {"name": "25_wampanoag_north_from_mink", "lat": 41.7892, "lon": -71.3329, "heading": 30},
+  {"name": "26_ep_lanes_taylor_dr", "lat": 41.8550, "lon": -71.3527, "heading": 90},
+  {"name": "27_pawtucket_riverside_south", "lat": 41.7950, "lon": -71.3622, "heading": 190},
+  {"name": "28_waterman_ep_center", "lat": 41.8198, "lon": -71.3665, "heading": 280},
+  {"name": "29_willett_bullocks_riverside", "lat": 41.7705, "lon": -71.3620, "heading": 270},
+  {"name": "30_washington_bridge_mid", "lat": 41.8182, "lon": -71.3870, "heading": 280},
+  {"name": "31_henderson_bridge_mid", "lat": 41.8290, "lon": -71.3780, "heading": 280}
+]

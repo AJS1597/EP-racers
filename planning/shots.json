@@ -1,0 +1,212 @@
+[
+ {
+  "name": "03_wampanoag_mink_dunkin_south",
+  "lat": 41.7893,
+  "lon": -71.3329,
+  "heading": 215
+ },
+ {
+  "name": "04_wampanoag_mink_dunkin_north",
+  "lat": 41.788,
+  "lon": -71.3333,
+  "heading": 35
+ },
+ {
+  "name": "05_wampanoag_mid_south",
+  "lat": 41.778,
+  "lon": -71.3316,
+  "heading": 210
+ },
+ {
+  "name": "06_wampanoag_mid_north",
+  "lat": 41.778,
+  "lon": -71.3316,
+  "heading": 30
+ },
+ {
+  "name": "07_wampanoag_south_barrington",
+  "lat": 41.7572,
+  "lon": -71.3264,
+  "heading": 35
+ },
+ {
+  "name": "08_county_rd_barrington",
+  "lat": 41.756,
+  "lon": -71.3258,
+  "heading": 195
+ },
+ {
+  "name": "09_town_pizza_willett_east",
+  "lat": 41.7609,
+  "lon": -71.3476,
+  "heading": 90
+ },
+ {
+  "name": "10_town_pizza_willett_west",
+  "lat": 41.7609,
+  "lon": -71.3476,
+  "heading": 270
+ },
+ {
+  "name": "11_willett_pawtucket",
+  "lat": 41.773,
+  "lon": -71.361,
+  "heading": 0
+ },
+ {
+  "name": "12_pawtucket_riverside_north",
+  "lat": 41.786,
+  "lon": -71.3636,
+  "heading": 0
+ },
+ {
+  "name": "13_pawtucket_warren_chelos",
+  "lat": 41.8101,
+  "lon": -71.3579,
+  "heading": 350
+ },
+ {
+  "name": "14_pawtucket_ep_center_north",
+  "lat": 41.8218,
+  "lon": -71.3556,
+  "heading": 0
+ },
+ {
+  "name": "15_pawtucket_miller_north",
+  "lat": 41.835,
+  "lon": -71.348,
+  "heading": 0
+ },
+ {
+  "name": "16_pawtucket_rumford_north",
+  "lat": 41.8505,
+  "lon": -71.357,
+  "heading": 350
+ },
+ {
+  "name": "17_ep_lanes_newport",
+  "lat": 41.8554,
+  "lon": -71.3519,
+  "heading": 300
+ },
+ {
+  "name": "18_chelos_rumford",
+  "lat": 41.8581,
+  "lon": -71.3545,
+  "heading": 190
+ },
+ {
+  "name": "19_chelos_ep_warren",
+  "lat": 41.8096,
+  "lon": -71.3548,
+  "heading": 90
+ },
+ {
+  "name": "20_shaws_riverside_willett",
+  "lat": 41.7602,
+  "lon": -71.3437,
+  "heading": 270
+ },
+ {
+  "name": "21_massasoit_n_broadway",
+  "lat": 41.8298,
+  "lon": -71.3628,
+  "heading": 270
+ },
+ {
+  "name": "22_washington_bridge_ep",
+  "lat": 41.8187,
+  "lon": -71.3835,
+  "heading": 285
+ },
+ {
+  "name": "23_henderson_bridge_ep",
+  "lat": 41.8291,
+  "lon": -71.3742,
+  "heading": 285
+ },
+ {
+  "name": "24_wampanoag_start_south",
+  "lat": 41.7979,
+  "lon": -71.3632,
+  "heading": 160
+ },
+ {
+  "name": "25_wampanoag_north_from_mink",
+  "lat": 41.7892,
+  "lon": -71.3329,
+  "heading": 30
+ },
+ {
+  "name": "26_ep_lanes_taylor_dr",
+  "lat": 41.855,
+  "lon": -71.3527,
+  "heading": 90
+ },
+ {
+  "name": "27_pawtucket_riverside_south",
+  "lat": 41.795,
+  "lon": -71.3622,
+  "heading": 190
+ },
+ {
+  "name": "28_waterman_ep_center",
+  "lat": 41.8198,
+  "lon": -71.3665,
+  "heading": 280
+ },
+ {
+  "name": "29_willett_bullocks_riverside",
+  "lat": 41.7705,
+  "lon": -71.362,
+  "heading": 270
+ },
+ {
+  "name": "30_washington_bridge_mid",
+  "lat": 41.8182,
+  "lon": -71.387,
+  "heading": 280
+ },
+ {
+  "name": "31_henderson_bridge_mid",
+  "lat": 41.829,
+  "lon": -71.378,
+  "heading": 280
+ },
+ {
+  "name": "32_millers_roast_beef_pawtucket",
+  "lat": 41.8058,
+  "lon": -71.3606,
+  "heading": 0
+ },
+ {
+  "name": "33_millers_famous_warren",
+  "lat": 41.8115,
+  "lon": -71.3591,
+  "heading": 280
+ },
+ {
+  "name": "34_town_pizza_plaza",
+  "lat": 41.7601,
+  "lon": -71.3452,
+  "heading": 250
+ },
+ {
+  "name": "35_county_rd_at_trail",
+  "lat": 41.7564,
+  "lon": -71.3256,
+  "heading": 300
+ },
+ {
+  "name": "36_county_rd_to_willett",
+  "lat": 41.759,
+  "lon": -71.342,
+  "heading": 320
+ },
+ {
+  "name": "37_massasoit_county_barrington",
+  "lat": 41.7493,
+  "lon": -71.3186,
+  "heading": 90
+ }
+]

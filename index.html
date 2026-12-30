@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>EP Racers</title>
+  <meta name="description" content="EP Racers: night street racing in East Providence, Riverside and Rumford, Rhode Island.">
+  <meta name="theme-color" content="#06080f">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <canvas id="c" aria-label="EP Racers game view"></canvas>
+
+  <div id="loading" class="overlay">
+    <div class="load-box">
+      <div class="logo">EP<span>RACERS</span></div>
+      <div class="tagline">EAST PROVIDENCE · RIVERSIDE · RUMFORD</div>
+      <div class="load-bar"><div id="load-fill"></div></div>
+      <div id="load-text">LOADING AREA 1…</div>
+    </div>
+  </div>
+
+  <div id="menu" class="overlay hidden">
+    <div class="menu-box">
+      <div class="logo">EP<span>RACERS</span></div>
+      <div class="tagline">EAST PROVIDENCE · RIVERSIDE · RUMFORD</div>
+      <p class="blurb">Night free roam. Wampanoag Trail, Willett Ave, Pawtucket Ave, Newport Ave.
+        No cops, no races. Just drive.</p>
+      <div class="cars" id="cars"></div>
+      <button id="start-btn" class="btn primary" type="button">START ENGINE</button>
+      <div class="keys">
+        <span><b>W A S D</b> / arrows: drive</span>
+        <span><b>SPACE</b>: handbrake</span>
+        <span><b>SHIFT</b>: nitro</span>
+        <span><b>C</b>: camera</span>
+        <span><b>R</b>: reset</span>
+        <span><b>T</b>: time of day</span>
+        <span><b>M</b>: mute</span>
+        <span><b>ESC</b>: pause</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="hud" class="hidden">
+    <div id="banner"><span id="road-name"></span></div>
+    <div id="minimap-wrap"><canvas id="minimap" width="220" height="220"></canvas></div>
+    <div id="speedo">
+      <div class="row">
+        <span id="speed">0</span><span class="unit">MPH</span>
+        <span id="gear">N</span>
+      </div>
+      <div class="bar nitro"><div id="nitro-fill"></div><span>NITRO</span></div>
+      <div id="drift"></div>
+    </div>
+    <div id="topleft">
+      <div id="car-name"></div>
+      <div id="tod-name"></div>
+    </div>
+    <div id="touch">
+      <div class="pad left">
+        <button data-key="left" type="button" aria-label="Steer left">◀</button>
+        <button data-key="right" type="button" aria-label="Steer right">▶</button>
+      </div>
+      <div class="pad right">
+        <button data-key="brake" type="button" aria-label="Brake">▼</button>
+        <button data-key="hand" type="button" aria-label="Handbrake">✋</button>
+        <button data-key="gas" type="button" aria-label="Throttle">▲</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="pause" class="overlay hidden">
+    <div class="menu-box small">
+      <div class="logo small">PAUSED</div>
+      <button id="resume-btn" class="btn primary" type="button">RESUME</button>
+      <button id="quit-btn" class="btn" type="button">BACK TO MENU</button>
+      <div class="keys">
+        <span><b>W A S D</b>: drive</span><span><b>SPACE</b>: handbrake</span>
+        <span><b>SHIFT</b>: nitro</span><span><b>C</b>: camera</span>
+        <span><b>R</b>: reset</span><span><b>T</b>: time of day</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="err" class="overlay hidden"><div class="menu-box small"><div class="logo small">ERROR</div><pre id="err-text"></pre></div></div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
